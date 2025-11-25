@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logros de Argentina</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#00f0f8; --card:#001aff; --accent:#1e90ff; --muted:#3a4a5e; --glass: rgba(255,255,255,0.55);
+      --radius:14px; --container:1100px;
+    }
+    *{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial}
+    body{margin:0;background:linear-gradient(180deg,#A2CADF 0%, #A2CADF 60%);color:#020f55d0;min-height:100vh}
+    .wrap{max-width:var(--container);margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(180deg,#0099ff 0%, #0066ff 60%);display:flex;align-items:center;justify-content:center;color:#022; font-weight:800}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+
+    .hero{margin-top:22px;background:var(--glass);padding:18px;border-radius:12px;display:flex;gap:20px;align-items:center}
+    .hero .text{flex:1}
+    .cta{background:linear-gradient(90deg,var(--accent),#3b82f6);padding:10px 14px;border-radius:10px;color:#04233a;font-weight:700;border:none;cursor:pointer}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+    @media (max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:640px){.grid{grid-template-columns:1fr}}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:var(--radius);min-height:160px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .card h3{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:14px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.04);font-weight:600;font-size:13px}
+
+    .timeline{margin-top:26px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);padding:16px;border-radius:12px}
+    .timeline ul{list-style:none;padding:0;margin:0}
+    .timeline li{padding:10px 6px;border-left:3px solid rgba(255,255,255,0.03);margin-left:8px;margin-bottom:10px}
+    .timeline li strong{display:block}
+
+    footer{margin-top:26px;color:var(--muted);font-size:14px;text-align:center}
+
+    .download{margin-left:auto}
+    .hero-meta{font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      
+      <div>
+        <h1>25 de Mayo — Revolución y Cultura Nacional</h1>
+        <p class="lead">Página dedicada a conmemorar la Revolución de Mayo de 1810, sus protagonistas y su importancia histórica.</p>
+    
+    </header>
+
+ 
+
+
+    <section class="grid" aria-label="25 de Mayo — Contenido principal">
+      <article class="card">
+        <h3>La Revolución de Mayo</h3>
+        <p class="muted">El 25 de mayo de 1810 marcó el inicio del proceso revolucionario que dio origen al primer gobierno patrio y sembró las bases de la independencia argentina.</p>
+      </article>
+
+      <article class="card">
+        <h3>Cabildo Abierto</h3>
+        <p class="muted">El Cabildo Abierto del 22 de mayo reunió a vecinos influyentes que debatieron el futuro político del Virreinato del Río de la Plata.</p>
+      </article>
+
+      <article class="card">
+        <h3>La Primera Junta</h3>
+        <p class="muted">Integrada por Saavedra, Moreno, Belgrano, Alberti, Azcuénaga, Matheu y Larrea, fue el primer gobierno criollo en territorio rioplatense.</p>
+      </article>
+
+      <article class="card">
+        <h3>Protagonistas</h3>
+        <p class="muted">Figuras clave como Cornelio Saavedra, Manuel Belgrano, Juan José Castelli y Mariano Moreno impulsaron las ideas revolucionarias.</p>
+      </article>
+
+      <article class="card">
+        <h3>Contexto Social</h3>
+        <p class="muted">La crisis de la monarquía española y el deseo de autonomía impulsaron a la población a organizarse políticamente.</p>
+      </article>
+
+      <article class="card">
+        <h3>Símbolos Patrios</h3>
+        <p class="muted">El 25 de mayo inspiró símbolos como la escarapela, la bandera y celebraciones tradicionales del espíritu nacional.</p>
+      </article>
+    </section>
+
+    <section class="timeline" aria-label="Línea del tiempo">
+      <h3 style="margin-top:0">Línea del tiempo — Camino a la Revolución</h3>
+      <ul>
+        <li><strong>1806-1807</strong> — Invasiones Inglesas: fortalecen la identidad criolla y la organización militar local.</li>
+        <li><strong>1808</strong> — Crisis en España: la caída de Fernando VII genera incertidumbre política.</li>
+        <li><strong>22 de mayo de 1810</strong> — Cabildo Abierto para definir el futuro del virreinato.</li>
+        <li><strong>24 de mayo de 1810</strong> — Se forma una Junta encabezada por Cisneros, rechazada por el pueblo.</li>
+        <li><strong>25 de mayo de 1810</strong> — Se establece la Primera Junta, marcando el inicio del proceso revolucionario.</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <script>
+    function saveFile(){
+      const html = document.documentElement.outerHTML;
+      const blob = new Blob([html], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'logros-argentina.html';
+      document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
